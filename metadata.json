@@ -1,0 +1,6 @@
+{
+  "name": "Online Book Library",
+  "description": "An elegant, comprehensive books, authors, and library search tool utilizing the Open Library API to browse millions of works, categories, and direct editions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
